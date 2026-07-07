@@ -1,0 +1,9 @@
+blood_group,percentage,estimated_7_day_demand,current_stock,risk_level,recommended_action
+AB-,0.48,6,4,Critical,Urgently contact AB- donors and request blood from nearby blood banks.
+A+,21.8,280,300,High,Start donor outreach for A+ and review stock daily.
+O+,32.53,418,500,High,Start donor outreach for O+ and review stock daily.
+B+,32.1,413,500,High,Start donor outreach for B+ and review stock daily.
+A-,1.36,17,25,Medium,Keep reserve stock ready for A- and monitor demand.
+AB+,7.7,99,150,Medium,Keep reserve stock ready for AB+ and monitor demand.
+O-,2.03,26,40,Medium,Keep reserve stock ready for O- and monitor demand.
+B-,2.0,26,40,Medium,Keep reserve stock ready for B- and monitor demand.
